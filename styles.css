@@ -1,0 +1,91 @@
+/* 🌐 Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  text-align: center;
+}
+
+/* Encabezado */
+header {
+  background-color: aqua;
+  color: darkblue;
+  padding: 10px;
+}
+
+/* Contenedor de columnas */
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 20px;
+}
+
+/* Estilo de cada columna */
+.columna {
+  text-align: center;
+  padding: 10px;
+}
+
+/* Columna izquierda */
+.izquierda {
+  background-color: pink;
+  height: 100px;
+}
+
+/* Columna derecha */
+.derecha {
+  background-color: gray;
+  height: 200px;
+}
+
+/* Pie de página */
+footer {
+  background-color: black;
+  color: white;
+  padding: 8px;
+  font-size: 14px;
+}
+
+/* 📱 Diseño para pantallas pequeñas */
+@media screen and (max-width: 767px) {
+  body {
+    background-color: white;
+  }
+
+  header {
+    background-color: white;
+    color: black;
+  }
+
+  .contenedor {
+    flex-direction: column; /* apilar columnas */
+    align-items: center;
+  }
+
+  .izquierda,
+  .derecha {
+    width: 40%; /* ancho del 40% */
+  }
+
+  footer {
+    background-color: black;
+    color: white;
+  }
+}
+
+/* 💻 Diseño para pantallas grandes */
+@media screen and (min-width: 768px) {
+  body {
+    background-color: aqua;
+  }
+
+  .izquierda,
+  .derecha {
+    width: 80%; /* ancho del 80% */
+  }
+
+  .contenedor {
+    flex-direction: row; /* columnas una al lado de la otra */
+  }
+}
